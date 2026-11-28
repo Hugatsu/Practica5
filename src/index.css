@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+
+@theme{
+
+    /*Color de fondo*/
+    --color-dia: #a5e0f3;
+    --color-noche: #1e1e4b;
+
+    /*Tipo de letra*/
+    --font-display: "Pirata One", sans-serif;
+}
