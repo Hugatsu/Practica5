@@ -7,7 +7,7 @@ export default function Navbar() {
         <img src="/logPose.png" alt="Log Pose" className="h-12"/>
       </a>
 
-      <ul className="hidden gap-6 md:flex">
+      <ul className="hidden gap-6 md:flex text-white">
         {enlaces.map((enlace) => (
           <li key={enlace}>
             <a
