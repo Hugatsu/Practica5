@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme{
 
@@ -9,4 +10,18 @@
 
     /*Tipo de letra*/
     --font-display: "Pirata One", sans-serif;
+
+    /* Animación de entrada → genera la clase animate-entrada */
+    --animate-entrada: entrada 0.8s ease-out both;
+
+    @keyframes entrada {
+        from {
+        opacity: 0;
+        transform: translateY(1.5rem);
+        }
+        to {
+        opacity: 1;
+        transform: translateY(0);
+        }
+  }
 }

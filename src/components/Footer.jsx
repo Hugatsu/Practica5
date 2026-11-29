@@ -2,7 +2,7 @@ const enlaces = ["Inicio", "Arcos", "Tripulación", "Contacto"];
 
 export default function Footer() {
   return (
-    <footer className="bg-noche px-4 py-10 text-dia dark:bg-black/30">
+    <footer className="bg-noche px-4 py-10 text-dia dark:bg-dia dark:text-noche">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-6 text-center md:flex-row md:justify-between md:text-left">
         {/* Izquierda: nombre y descripción */}
         <div>
@@ -16,7 +16,7 @@ export default function Footer() {
             <li key={enlace}>
               <a
                 href="#"
-                className="rounded px-2 py-1 hover:underline focus-visible:ring-2 focus-visible:ring-current"
+                className="rounded px-2 py-2 hover:underline focus-visible:ring-2 focus-visible:ring-current"
               >
                 {enlace}
               </a>

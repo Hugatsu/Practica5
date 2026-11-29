@@ -1,4 +1,6 @@
-const enlaces = ["Inicio", "Sagas", "Tripulación", "Contacto"];
+import BotonTema from "./BotonTema";
+
+const enlaces = ["Inicio", "Arcos", "Tripulación", "Contacto"];
 
 export default function Navbar() {
   return (
@@ -6,19 +8,21 @@ export default function Navbar() {
       <a href="#">
         <img src="/logPose.png" alt="Log Pose" className="h-12"/>
       </a>
-
-      <ul className="hidden gap-6 md:flex text-white">
-        {enlaces.map((enlace) => (
-          <li key={enlace}>
-            <a
-              href="#"
-              className="rounded px-2 py-1 hover:underline focus-visible:ring-2 focus-visible:ring-current"
-            >
-              {enlace}
-            </a>
-          </li>
-        ))}
-      </ul>
+      <div className="flex items-center gap-4">
+        <ul className="hidden gap-6 md:flex text-white">
+          {enlaces.map((enlace) => (
+            <li key={enlace}>
+              <a
+                href="#"
+                className="rounded px-2 py-2 hover:underline focus-visible:ring-2 focus-visible:ring-current"
+              >
+                {enlace}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <BotonTema/>
+      </div>
     </nav>
   );
 }
