@@ -1,10 +1,11 @@
+import Hero from "./components/Hero"
 import Navbar from "./components/Navbar"
 
 export default function App(){
     return(
         <>
+            <Hero/>
             <Navbar/>
-            <h1 className="font-display">LOG POSE</h1>
         </>
     )
 }
